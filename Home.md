@@ -115,5 +115,5 @@
 
 
 ## Презентация проекта
-[Презентация проекта]()
+[Презентация проекта](https://docs.google.com/presentation/d/1YhR8JZXEmzevDBtmH9l1pshWVXcEpG-vFL69hPpFvR8/edit?usp=sharing)
 
